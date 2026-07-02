@@ -16,4 +16,5 @@
 #B: Não beba. 
 #C: bobo
 #B: Eu não!
-#C: cachorra
+#C: teste
+#B: Testado! hahaha! Acho que estou funcionando.
