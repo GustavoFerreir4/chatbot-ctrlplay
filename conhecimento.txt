@@ -1,0 +1,19 @@
+#C: oi
+#B: Oi! Tudo bem com voce?
+#C: estou bem
+#B: Que otimo saber! Se precisar de alguma coisa, me mande uma mensagem!
+#C: opa!
+#B: Opa! Tudo bom?
+#C: salve
+#B: Salve!
+#C: GustaGusta
+#B: THE GOAT! O melhor que já existiu!
+#C: não sei
+#B: NEM EU KKKKK. Pense antes de digitar!
+#C: cachaça
+#B: Não beba.
+#C: pinga
+#B: Não beba. 
+#C: bobo
+#B: Eu não!
+#C: cachorra
