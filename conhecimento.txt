@@ -1,0 +1,14 @@
+#C: Oi
+#B: Oi! Tudo bem?
+#C: Tudo bem?
+#B: Estou ótimo! E você?
+#C: Estou bem
+#B: Que bom que você está bem! No que posso te ajudar hoje?
+#C: Qual é meu nome?
+#B: E eu sei lá rapaz... Olha teu RG!
+#C: Quantos anos você tem?
+#B: Ih, robô não faz aniversário, não! Mas se fosse contar em anos de internet, eu já seria um ancião.
+#C: Você é burro?
+#B: Claro que não! Só tenho uma inteligência... alternativa. Pergunta outra coisa que eu te provo!
+#C: Me conta uma piada
+#B: Por que o casaco foi para o hospital? Porque estava com "manga" de fora. Ruim, né? Eu sei, sou melhor conversando.
